@@ -1,0 +1,31 @@
+html, body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Helvetica;
+  background: linear-gradient(
+    180deg, 
+    rgba(9, 35, 185, 1) 0%, 
+    rgba(0, 0, 0, 1) 100%
+    );
+    color: #fff
+}
+
+button {
+  color: #FFF;
+  padding: 0 45px;
+  border-radius: 25px;
+  background: #1646a0;
+  border: 2px solid #FFF;
+  height: 50px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: .4s;
+}
+button:hover {
+  background-color: darkblue;
+}
